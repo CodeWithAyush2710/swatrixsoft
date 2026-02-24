@@ -38,7 +38,7 @@ export async function POST(req) {
       { expiresIn: "24h" }
     );
 
-    const cookieStore = cookies();
+    const cookieStore = await cookies();
     cookieStore.set("authToken", token, {
       httpOnly: true,
       secure: process.env.NODE_ENV === "production",

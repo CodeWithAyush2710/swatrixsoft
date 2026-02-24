@@ -1,0 +1,18 @@
+services:
+  swatrixsoft:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args: {}
+        # Uncomment when Paytm env vars are ready:
+        # NEXT_PUBLIC_PAYTM_MID: ${NEXT_PUBLIC_PAYTM_MID}
+        # NEXT_PUBLIC_PAYTM_WEBSITE: ${NEXT_PUBLIC_PAYTM_WEBSITE}
+        # NEXT_PUBLIC_PAYTM_ENV: ${NEXT_PUBLIC_PAYTM_ENV}
+    image: swatrixsoft:latest
+    container_name: swatrixsoft_app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    # Load all secrets from .env.local automatically
+    env_file:
+      - .env.local

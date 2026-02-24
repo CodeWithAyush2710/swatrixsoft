@@ -6,7 +6,8 @@ export const metadata = {
   description: "Web Development Company in Jodhpur",
 };
 
-const SingleEventLayout = ({ params }) => {
+const SingleEventLayout = async props => {
+  const params = await props.params;
 
   return (
     <>

@@ -31,15 +31,11 @@ const HomeTechnologyBanner = () => {
                   </p>
 
                   <div className="slider-btn rbt-button-group justify-content-center">
-                    <Link href="/contact" legacyBehavior>
-                      <a className="rbt-btn btn-gradient rbt-switch-btn rbt-switch-y me-3">
-                        <span data-text="Get a Solution">Get a Solution</span>
-                      </a>
+                    <Link href="/contact" className="rbt-btn btn-gradient rbt-switch-btn rbt-switch-y me-3">
+                      <span data-text="Get a Solution">Get a Solution</span>
                     </Link>
-                    <Link href="/hireteam" legacyBehavior>
-                      <a className="rbt-btn btn-border rbt-switch-btn rbt-switch-y">
-                        <span data-text="Hire a Team">Hire a Team</span>
-                      </a>
+                    <Link href="/hireteam" className="rbt-btn btn-border rbt-switch-btn rbt-switch-y">
+                      <span data-text="Hire a Team">Hire a Team</span>
                     </Link>
                   </div>
 

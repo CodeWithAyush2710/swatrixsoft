@@ -13,7 +13,8 @@ const getPageContent = async (slug) => {
   }
 };
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   try {
     const { meta } = await getPageContent(params.slug);
     return { title: meta.title };
@@ -22,7 +23,8 @@ export async function generateMetadata({ params }) {
   }
 }
 
-const PostFormatQuotelayout = async ({ params }) => {
+const PostFormatQuotelayout = async props => {
+  const params = await props.params;
   try {
     const { content } = await getPageContent(params.slug);
 

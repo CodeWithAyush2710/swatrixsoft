@@ -1,9 +1,10 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React, { useEffect, use } from "react";
 import { useRouter } from "next/navigation";
 
-const Profile = ({ params }) => {
+const Profile = props => {
+  const params = use(props.params);
   const router = useRouter();
   const postId = params.profileId;
 

@@ -9,7 +9,7 @@ export async function GET(req) {
   try {
     await dbConnect();
 
-    const cookieStore = cookies();
+    const cookieStore = await cookies();
     const token = cookieStore.get("authToken")?.value;
 
     if (!token) {
